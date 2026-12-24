@@ -118,15 +118,6 @@ function hosting_custom_settings_user_default_permissions() {
     'module' => 'libraries',
   );
 
-  // Exported permission: 'access overlay'.
-  $permissions['access overlay'] = array(
-    'name' => 'access overlay',
-    'roles' => array(
-      'authenticated user' => 'authenticated user',
-    ),
-    'module' => 'overlay',
-  );
-
   // Exported permission: 'access printer-friendly version'.
   $permissions['access printer-friendly version'] = array(
     'name' => 'access printer-friendly version',
