@@ -527,40 +527,6 @@ function hosting_custom_settings_strongarm() {
   $strongarm = new stdClass();
   $strongarm->disabled = FALSE; /* Edit this to true to make a default strongarm disabled initially */
   $strongarm->api_version = 1;
-  $strongarm->name = 'overlay_paths_ui_paths';
-  $strongarm->value = array(
-    'admin/hosting' => array(
-      'width' => '80%',
-    ),
-    'admin/hosting/*' => array(
-      'width' => '80%',
-    ),
-    'comment/reply/*' => array(
-      'width' => '80%',
-    ),
-    'hosting/*/add' => array(
-      'width' => '80%',
-    ),
-    'hosting/task/*' => TRUE,
-    'node/*/tasks' => array(
-      'width' => '80%',
-    ),
-    'node/add/*' => array(
-      'width' => '80%',
-    ),
-    'user/register' => array(
-      'width' => '80%',
-    ),
-    'user/register/*' => array(
-      'width' => '80%',
-    ),
-    'user/register/step/2' => FALSE,
-  );
-  $export['overlay_paths_ui_paths'] = $strongarm;
-
-  $strongarm = new stdClass();
-  $strongarm->disabled = FALSE; /* Edit this to true to make a default strongarm disabled initially */
-  $strongarm->api_version = 1;
   $strongarm->name = 'revision_delete';
   $strongarm->value = array(
     'book' => 0,
