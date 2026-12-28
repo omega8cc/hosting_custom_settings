@@ -339,9 +339,7 @@ function hosting_custom_settings_user_default_permissions() {
   // Exported permission: 'administer permissions'.
   $permissions['administer permissions'] = array(
     'name' => 'administer permissions',
-    'roles' => array(
-      'root' => 'root',
-    ),
+    'roles' => array(),
     'module' => 'user',
   );
 
